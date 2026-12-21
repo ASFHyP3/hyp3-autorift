@@ -54,8 +54,8 @@ develop = [
     "pytest-console-scripts",
     "pytest-cov",
     "responses",
-    "ruff==0.17.4",
-    "mypy==2.4.1",
+    "ruff==0.17.8",
+    "mypy==2.5.0",
     "types-requests",
 ]
 
